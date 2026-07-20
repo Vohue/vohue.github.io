@@ -1,1 +1,1 @@
-experimnet of copying actions from this site https://lexi-jones.github.io/website-creation/
+just an attempt: https://lexi-jones.github.io/website-creation/
