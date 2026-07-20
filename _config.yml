@@ -1,5 +1,2 @@
-# Theme Settings
-remote_theme: "mmistakes/minimal-mistakes@4.28.0"
-# Plugins
-plugins:
-  - jekyll-include-cache
+"mmistakes/minimal-mistakes@4.28.0"
+jekyll-include-cache
